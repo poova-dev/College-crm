@@ -1,0 +1,6 @@
+.DS_Store
+/uploads/
+# XAMPP related
+/xampp/
+# SQL dumps (optional, but often good to exclude if not needed)
+# *.sql

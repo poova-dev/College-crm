@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>KGASC Admin Login</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="bg-gray-200">
+    <div class="max-w-md mx-auto mt-24 p-6 bg-white shadow rounded">
+      <h2 class="text-xl text-center font-bold text-gray-800 mb-6">
+        KGASC Admin Login
+      </h2>
+      <form action="admin_login.php" method="POST">
+        <div class="mb-4">
+          <label>Username</label>
+          <input type="text" name="username" class="form-control" required />
+        </div>
+        <div class="mb-4">
+          <label>Password</label>
+          <input
+            type="password"
+            name="password"
+            class="form-control"
+            required
+          />
+        </div>
+        <div class="text-center">
+          <button
+            type="submit"
+            class="bg-blue-700 text-white px-4 py-2 rounded hover:bg-blue-900"
+          >
+            Login
+          </button>
+        </div>
+      </form>
+    </div>
+  </body>
+</html>
