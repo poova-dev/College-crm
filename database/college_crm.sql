@@ -4,8 +4,8 @@
 -- Standard: MySQL 5.7+ / MariaDB 10.3+ / PHP 8+
 -- ==========================================================
 
-CREATE DATABASE IF NOT EXISTS `college_crm` DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
-USE `college_crm`;
+-- Note: If running on local MySQL, create database first: CREATE DATABASE college_crm; USE college_crm;
+-- On shared hosts (InfinityFree/cPanel), select your database in phpMyAdmin and import this file directly.
 
 SET FOREIGN_KEY_CHECKS = 0;
 
